@@ -322,6 +322,7 @@ Projects
 * [Portainer](https://github.com/portainer/portainer) - Containerized web-based UI for managing for Docker, Docker Swarm and Kubernetes environments.
 * [CyclopsUI](https://github.com/cyclops-ui/cyclops) - Dynamically rendered UI for Kubernetes resources based on Helm templating engine
 * [KubeStellar Console](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard with CNCF project integrations, real-time observability, and guided install missions across edge and cloud clusters.
+* [EnvMap](https://github.com/ammar-hassoun/envmap) - Self-hosted web UI for many clusters at once: workloads, pods and events, GitOps values edited and sealed through git, Argo CD and Flux, certificates, and recorded privileged access to servers.
 
 ## Desktop applications
 

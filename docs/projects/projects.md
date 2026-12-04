@@ -523,6 +523,7 @@ Projects
 
 * [kube-score](https://github.com/zegl/kube-score) - Kubernetes object analysis with recommendations for improved reliability and security
 * [popeye](https://github.com/derailed/popeye) - Kubernetes cluster resource sanitzer
+* [k8s-guardian](https://github.com/andronaft/k8s-guardian) - Checks manifests, Helm charts and Kustomize overlays for reliability and security issues, checks them against the live cluster, and exports the same rules as ValidatingAdmissionPolicies or Kyverno policies
 
 ## Tuning
 

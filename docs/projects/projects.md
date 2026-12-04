@@ -125,7 +125,7 @@ Projects
 * [k3d](https://github.com/rancher/k3d) - Quickly create single- or multi-node k3s clusters in containerized nodes
 * [kube-monkey](https://github.com/asobti/kube-monkey) - Chaos Monkey for Kubernetes clusters
 * [Kubeadm-dind-cluster](https://github.com/kubernetes-sigs/kubeadm-dind-cluster) - multi-node test cluster based on kubeadm
-* [KUTTL](https://kuttl.dev) - KUTTL (Kubernetes Test Tool) is a toolkit for testing Kubernetes Operators
+* [KUTTL](https://github.com/kudobuilder/kuttl) - KUTTL (Kubernetes Test Tool) is a toolkit for testing Kubernetes Operators
 * [PowerfulSeal](https://github.com/bloomberg/powerfulseal) - kills targeted pods and machines to test your software reliability
 * [Sonobuoy](https://github.com/vmware-tanzu/sonobuoy) - Diagnostic tool that runs Kubernetes conformance tests
 * [Test-Infra](https://github.com/kubernetes/test-infra)
@@ -199,7 +199,7 @@ Projects
 * [kooper](https://github.com/spotahome/kooper) - Simple Go library to create Kubernetes operators and controllers
 * [Kubernetes Operators](https://github.com/sapcc/kubernetes-operators)
 * [KubeVirt](https://github.com/kubevirt)
-* [KUDO](https://kudo.dev) - KUDO (Kubernetes Universal Declarative Operator) is a toolset for writing Kubernetes Operators
+* [KUDO](https://github.com/kudobuilder/kudo) - KUDO (Kubernetes Universal Declarative Operator) is a toolset for writing Kubernetes Operators
 * [Kured](https://github.com/weaveworks/kured) - Kured (Kubernetes Reboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots
 * [Memcached](https://github.com/kbst/memcached)
 * [MongoDB](https://github.com/kbst/mongodb)
@@ -288,7 +288,7 @@ Projects
 * [Consul](https://www.consul.io/docs/platform/k8s/index.html)
 * [Envoy](https://www.envoyproxy.io/)
 * [Istio](http://istio.io/)
-* [Linkerd](http://linkerd.io/getting-started/k8s/)
+* [Linkerd](https://linkerd.io/2/getting-started/)
 * [Weave Mesh](https://github.com/weaveworks/mesh)
 * [Maesh: Simpler Service Mesh](https://github.com/containous/maesh) - Maesh is a straight-forward, easy to configure, and non-invasive service mesh that allows visibility and management of the traffic flows inside any Kubernetes cluster.
 * [Cilium](https://cilium.io/) - eBPF-based Networking, Observability, and Security
@@ -412,8 +412,8 @@ Projects
 * [kustomize](https://github.com/kubernetes-sigs/kustomize) - Customization using partial specs
 * [Pulumi](https://www.pulumi.com/kubernetes/) - Provides a SDK for k8s deployments targeting on-premises clusters and major cloud vendors' managed services.
 * [Puppet](http://forge.puppet.com/garethr/kubernetes/readme)
-* [Saltstack](http://docs.saltstack.com/en/latest/ref/modules/all/salt.modules.k8s.html)
-* [Cue](https://cue.googlesource.com/cue/+/HEAD/doc/tutorial/kubernetes/README.md) - A data constraint language which aims to simplify tasks involving defining and using data. Cue is a superset of JSON
+* [Saltstack](https://github.com/salt-extensions/saltext-kubernetes)
+* [Cue](https://github.com/cue-lang/cue/tree/master/doc/tutorial/kubernetes) - A data constraint language which aims to simplify tasks involving defining and using data. Cue is a superset of JSON
 * [ytt](https://github.com/k14s/ytt) - YAML templating tool that works on YAML structure allowing you to focus on your data instead of how to properly escape it.
 * [kosko](https://github.com/tommy351/kosko) - Write Kubernetes manifests in JavaScript and validate against Kubernetes OpenAPI definitions.
 * [MicroConfig](https://microconfig.io) - Awesome tool for microservice configuration management. Works with app configs, helm values, kubernetes resources and more.
@@ -478,7 +478,7 @@ Projects
 ## Big Data
 
 * [Kube-Yarn](https://github.com/Comcast/kube-yarn)
-* [Spark](https://github.com/kubernetes/examples/tree/master/staging/spark)
+* [Spark](https://github.com/kubernetes/examples/tree/master/_archived/spark)
 
 ## Machine Learning
 
@@ -569,7 +569,7 @@ Projects
 Persistent Volume Providers
 =======================================================================
 
-*List of some Persistent Volume Providers for Kubernetes.Check out [Persistent Volume Providers](https://github.com/kubernetes/examples/tree/master/staging/persistent-volume-provisioning) for more info*
+*List of some Persistent Volume Providers for Kubernetes.Check out [Persistent Volume Providers](https://github.com/kubernetes/examples/tree/master/_archived/persistent-volume-provisioning) for more info*
 
 * [AWS](http://aws.amazon.com)
 * [CephRBD](http://ceph.com/ceph-storage/block-storage/)
@@ -620,7 +620,7 @@ Container Storage Interface Plugins
 * [Portworx](https://github.com/libopenstorage/openstorage/tree/master/csi)
 * [Quobyte](https://github.com/quobyte/quobyte-csi)
 * [S3](https://github.com/ctrox/csi-s3)
-* [Vault](https://github.com/kubevault/csi-driver)
+* [Vault](https://github.com/hashicorp/vault-csi-provider)
 * [VMware vSphere](https://github.com/kubernetes-sigs/vsphere-csi-driver)
 
 Cluster API Providers

@@ -11,3 +11,4 @@ Interactive Learning Environments
 * [YouBrokeProd](https://youbrokeprod.com) - Interactive game for debugging production incidents including Kubernetes CrashLoopBackOff scenarios
 * [SudoRank](https://sudorank.com) - Hands-on Kubernetes challenges on real Linux VMs covering pod debugging, service networking, RBAC, and cluster troubleshooting
 * [DevOpsLesson Kubernetes Playground](https://devopslesson.com/playground/kubernetes) - Free browser-based Kubernetes lab; run real kubectl commands in a simulated environment.
+* [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Kubernetes platform-engineering simulator: builds a production-shaped cluster locally or in Codespaces, injects reversible faults and grades the fix against the live cluster.

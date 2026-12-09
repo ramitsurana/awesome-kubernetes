@@ -349,6 +349,7 @@ Projects
 * [kconf](https://github.com/particledecay/kconf) - Manage multiple kubeconfigs easily and switch between them
 * [Ksql](https://github.com/brendandburns/ksql)
 * [kube-prompt](https://github.com/c-bata/kube-prompt) - Interactive kubernetes client built using go-prompt.
+* [kube-belay](https://github.com/andronaft/kube-belay) - Local proxy between an AI agent (or kubectl) and the Kubernetes API server: reads pass through, every write is dry-run first, explained in plain words and held for approval
 * [kube-ps1](https://github.com/jonmosco/kube-ps1) - Kubernetes prompt helper for bash and zsh.
 * [Kube-shell](https://github.com/cloudnativelabs/kube-shell) - Integrated shell for working with the Kubernetes CLI
 * [kube-tmux](https://github.com/jonmosco/kube-tmux) - Kubernetes tmux plugin to display the current context and namespace
@@ -523,6 +524,7 @@ Projects
 
 * [kube-score](https://github.com/zegl/kube-score) - Kubernetes object analysis with recommendations for improved reliability and security
 * [popeye](https://github.com/derailed/popeye) - Kubernetes cluster resource sanitzer
+* [k8s-guardian](https://github.com/andronaft/k8s-guardian) - Kubernetes guardrails that know your cluster: checks manifests, Helm charts and Kustomize overlays against the target cluster and can safely fix them; CLI, kubectl plugin, GitHub Action and MCP server
 
 ## Tuning
 

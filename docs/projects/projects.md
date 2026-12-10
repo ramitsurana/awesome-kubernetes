@@ -541,6 +541,7 @@ Projects
 ## Policy Management
 
 * [Kyverno](https://github.com/nirmata/kyverno) - Kubernetes Native Policy Management
+* [k8s-image-allowlist](https://github.com/wille/k8s-image-allowlist) - Helm chart that pins each namespace to the image repositories it may run, using a ValidatingAdmissionPolicy
 
 ## Plugins
 

@@ -8,24 +8,29 @@ on:
 jobs:
   linkChecker:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v5
 
       - name: Check links
-        uses: lycheeverse/lychee-action@v2.0.2
+        id: lychee
+        uses: lycheeverse/lychee-action@v2.9.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           args: --verbose --no-progress --timeout 10 --max-concurrency 2 --exclude 'twitter.com' -- './**/*.md'
           output: ./lychee/out.md
+          fail: false
       
       - name: Get current date
         id: date
-        run: echo "::set-output name=now::$(date +'%d-%m-%Y')"
+        run: echo "now=$(date +'%d-%m-%Y')" >> "$GITHUB_OUTPUT"
         
       - name: Create issue when fail
-        if: ${{ steps.lychee.outputs.exit_code }} != 0
-        uses: peter-evans/create-issue-from-file@v3
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v6.1.0
         with:
           title: Automated Links Checker Report for ${{ steps.date.outputs.now }}
           content-filepath: ./lychee/out.md

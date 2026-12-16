@@ -123,7 +123,7 @@ Projects
 * [Krucible](https://usekrucible.com/) - Quickly create temporary Kubernetes clusters for testing
 * [kind](https://github.com/bsycorp/kind) - A single node cluster to run your CI tests against thats ready in 30 seconds
 * [k3d](https://github.com/rancher/k3d) - Quickly create single- or multi-node k3s clusters in containerized nodes
-* [KSail](https://github.com/devantler-tech/ksail) - One CLI to create Kubernetes clusters on your laptop or in the cloud and deliver workloads to them with GitOps. Its throwaway local clusters and offline manifest validation make it a CI test step.
+* [KSail](https://github.com/devantler-tech/ksail) - One CLI to create Kubernetes clusters locally or in the cloud for CI and development, and deliver workloads to them with GitOps
 * [kube-monkey](https://github.com/asobti/kube-monkey) - Chaos Monkey for Kubernetes clusters
 * [Kubeadm-dind-cluster](https://github.com/kubernetes-sigs/kubeadm-dind-cluster) - multi-node test cluster based on kubeadm
 * [KUTTL](https://kuttl.dev) - KUTTL (Kubernetes Test Tool) is a toolkit for testing Kubernetes Operators

@@ -9,6 +9,7 @@ MOOC Courses / Tutorials
   - [Introduction to Kubernetes at edX](http://www.edx.org/course/introduction-kubernetes-linuxfoundationx-lfs158x)
   - [(Classpert) A list of free and paid Kubernetes courses from popular e-learning platforms](https://classpert.com/search/kubernetes)
   - [Complete Kubernetes Course in French (Free)](https://blog.stephane-robert.info/docs/conteneurs/orchestrateurs/kubernetes/) - A free and complete Kubernetes course in French covering core concepts, advanced usage, and practical examples.
+  - [Kubernetes Deep Dive by IT Playbook (chapter 1 free, rest paid)](https://itplaybook.org/courses/kubernetes-deep-dive/index.html) - A text course with audio narration in 14 chapters: workloads, storage, networking, scheduling, security, extending Kubernetes, packaging, observability, cluster operations and managed Kubernetes.
 
   ### [Tutorials](#tutorials)
 

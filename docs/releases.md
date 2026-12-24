@@ -3,6 +3,7 @@ Release Notes
 
 *Official release notes from the Kubernetes team on Stable Kubernetes Releases*
 
+* [Kubernetes support dates](https://versiondude.net/support/kubernetes) - Table of the recent minor releases with latest patch, end-of-life date and days remaining, refreshed from the upstream release schedule.
 * [Kubernetes-1.23](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.23.md)
 * [Kubernetes-1.22](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.22.md)
 * [Kubernetes-1.21](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.21.md)

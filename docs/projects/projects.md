@@ -487,6 +487,7 @@ Projects
 * [Fiber](https://github.com/uber/fiber) - Distributed computing library for AI on Kubernetes.
 * [kubeflow](https://github.com/google/kubeflow) - Machine Learning Toolkit for Kubernetes.
 * [mxnet-operator](https://github.com/deepinsight/mxnet-operator) - Tools for ML/MXNet on Kubernetes.
+* [open-vgpu](https://github.com/nodus-compute/open-vgpu) - Apache-2.0 zero-CUDA-header GPU virtualization shim, single-GPU fault-isolated Go Kubernetes Device Plugin, K8s 1.32+ DRA driver, Helm chart, and drop-in HAMi-core env compatibility.
 * [Polyaxon](https://github.com/polyaxon/polyaxon) - An open source platform for reproducible machine learning and deep learning on kubernetes
 * [seldon-core](https://github.com/SeldonIO/seldon-core) - Open source framework for deploying machine learning models on Kubernetes
 * [TensorFlow k8s](https://github.com/tensorflow/k8s)

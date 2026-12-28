@@ -123,6 +123,7 @@ Projects
 * [Krucible](https://usekrucible.com/) - Quickly create temporary Kubernetes clusters for testing
 * [kind](https://github.com/bsycorp/kind) - A single node cluster to run your CI tests against thats ready in 30 seconds
 * [k3d](https://github.com/rancher/k3d) - Quickly create single- or multi-node k3s clusters in containerized nodes
+* [KubeCap](https://github.com/Vtanneru/kubecap) - In-cluster Kubernetes load testing & capacity compiler with closed-loop binary search, CoreDNS/eBPF/conntrack infra tax attribution, circuit breaker, and verified YAML patch generation
 * [kube-monkey](https://github.com/asobti/kube-monkey) - Chaos Monkey for Kubernetes clusters
 * [Kubeadm-dind-cluster](https://github.com/kubernetes-sigs/kubeadm-dind-cluster) - multi-node test cluster based on kubeadm
 * [KUTTL](https://kuttl.dev) - KUTTL (Kubernetes Test Tool) is a toolkit for testing Kubernetes Operators

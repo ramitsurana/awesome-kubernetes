@@ -65,6 +65,7 @@ Useful Articles
 - [IPVS-Based In-Cluster Load Balancing Deep Dive](https://kubernetes.io/blog/2018/07/09/ipvs-based-in-cluster-load-balancing-deep-dive/)
 - [Calico for Kubernetes networking: the basics & examples](https://blog.palark.com/calico-for-kubernetes-networking-the-basics-examples/) by [Oleg Saprykin](https://github.com/xandr0s)
 - [Load balancing gRPC in Kubernetes with a service mesh](https://www.useanvil.com/blog/engineering/load-balancing-grpc-in-kubernetes-with-istio) by [Inshaal Amjad](https://www.linkedin.com/in/inshaal-amjad/)
+- [Kubernetes DNS Timeouts After CoreDNS Pod Deletion](https://devsaas.dev/blog/coredns-pod-deletion-dns-latency) - Why lookups start timing out minutes after a CoreDNS pod is rescheduled, and how ndots, conntrack and endpoint churn combine.
 
 ### [CI/CD](#ci/cd)
 

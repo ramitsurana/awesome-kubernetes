@@ -479,6 +479,7 @@ Projects
 
 * [Kube-Yarn](https://github.com/Comcast/kube-yarn)
 * [Spark](https://github.com/kubernetes/examples/tree/master/staging/spark)
+* [Filament](https://github.com/galaxy-io/filament) - Data replication engine (full, incremental and change data capture) with checkpointed, resumable runs. Deploys on Kubernetes with its Helm chart.
 
 ## Machine Learning
 

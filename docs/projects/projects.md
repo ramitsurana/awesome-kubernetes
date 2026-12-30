@@ -556,6 +556,7 @@ Projects
 ## Benchmark Tools
 
 * [Kubestone](https://github.com/xridge/kubestone/)
+* [OpsHubs Kubernetes Node Sizing & QoS Calculators](https://opshubs.space/tools/kubernetes-node-sizing-cost-calculator/) - Free browser-based calculators for Kubernetes allocatable memory/CPU bin-packing, QoS class verification, and Prometheus TSDB storage sizing.
 
 ## Chaos Engineering
 

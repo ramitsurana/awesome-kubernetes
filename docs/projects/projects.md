@@ -214,6 +214,7 @@ Projects
 * [Shell-operator](https://github.com/flant/shell-operator) - a tool for running event-driven scripts in a Kubernetes cluster.
 * [Terraform Controller](http://github.com/appvia/terraform-controller) - manages the lifecycle of terraform resources and leverages guardrails to provide an environment where developers to self-serve cloud resources
 * [TiDB Operator](https://github.com/pingcap/tidb-operator) - TiDB Operator manages TiDB clusters on Kubernetes and automates tasks related to operating a TiDB cluster.
+* [Valkey Operator](https://github.com/chideat/valkey-operator) - Production-ready Kubernetes operator for Valkey supporting Cluster (online slot rebalancing), Sentinel failover, and replica topologies with ACLs, cert-manager TLS, rolling upgrades, and Prometheus metrics.
 * [Vitess Operator](https://github.com/planetscale/vitess-operator)
 
 ## Custom Schedulers

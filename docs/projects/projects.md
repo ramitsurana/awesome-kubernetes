@@ -48,6 +48,7 @@ Projects
 * [k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) - Mirror images into your own registry and swap image references automatically.
 * [configurator](https://github.com/gopaddle-io/configurator) - A version control and a sync service that keeps Kubernetes ConfigMaps and Secrets in sync with the deployment.
 * [KubeDiagrams](https://github.com/philippemerle/KubeDiagrams) - A command-line tool to generate Kubernetes architecture diagrams from Kubernetes manifest files, kustomization files, Helm charts, and actual cluster state.
+* [Outpost](https://github.com/hookdeck/outpost) - Open-source outbound webhooks and event destinations infrastructure for Kubernetes and cloud-native workloads
 
 ## Package Managers
 

@@ -322,6 +322,7 @@ Projects
 * [Portainer](https://github.com/portainer/portainer) - Containerized web-based UI for managing for Docker, Docker Swarm and Kubernetes environments.
 * [CyclopsUI](https://github.com/cyclops-ui/cyclops) - Dynamically rendered UI for Kubernetes resources based on Helm templating engine
 * [KubeStellar Console](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard with CNCF project integrations, real-time observability, and guided install missions across edge and cloud clusters.
+* [DevOpsKit Karpenter Bin-Packing Simulator](https://devopskit.tools/tools/k8s-karpenter-bin-packing-simulator) - Client-side 2D Kubernetes bin-packing simulator comparing Karpenter vs Cluster Autoscaler node fragmentation, DaemonSet overhead, and instance costs.
 
 ## Desktop applications
 
